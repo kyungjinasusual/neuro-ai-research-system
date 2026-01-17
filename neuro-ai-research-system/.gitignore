@@ -1,0 +1,74 @@
+# Environment variables
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+dist/
+*.egg-info/
+
+# Workspace outputs (optional - you may want to version control some of these)
+.claude/workspace/experiments/
+.claude/workspace/memory/
+.claude/workspace/archive/
+*.log
+
+# Keep workspace structure but ignore contents
+.claude/workspace/hypotheses/*
+!.claude/workspace/hypotheses/.gitkeep
+.claude/workspace/papers/*
+!.claude/workspace/papers/.gitkeep
+.claude/workspace/presentations/*
+!.claude/workspace/presentations/.gitkeep
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# LaTeX
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+
+# OS
+.DS_Store
+Thumbs.db
+.directory
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Data files (typically large)
+*.h5
+*.hdf5
+*.npy
+*.npz
+*.pkl
+*.pt
+*.pth
+
+# Model checkpoints (can be large)
+checkpoints/
+models/saved/
+*.ckpt
+
+# Temporary files
+tmp/
+temp/
+*.tmp
